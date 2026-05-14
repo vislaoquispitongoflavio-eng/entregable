@@ -1,0 +1,64 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Amplificador Behringer EP2000",
+      "categoria": "Audio Profesional",
+      "precio": 450.00,
+      "stock": 5
+    },
+    {
+      "id": 2,
+      "nombre": "Guitarra Eléctrica Fender Stratocaster",
+      "categoria": "Instrumentos de Cuerda",
+      "precio": 1200.00,
+      "stock": 3
+    },
+    {
+      "id": 3,
+      "nombre": "Consola de Mezcla Digital Yamaha TF5",
+      "categoria": "Consolas",
+      "precio": 2800.00,
+      "stock": 2
+    },
+    {
+      "id": 4,
+      "nombre": "Micrófono Shure SM58",
+      "categoria": "Micrófonos",
+      "precio": 110.00,
+      "stock": 15
+    },
+    {
+      "id": 5,
+      "nombre": "Monitor de Estudio KRK Rokit 5",
+      "categoria": "Audio Profesional",
+      "precio": 350.00,
+      "stock": 8
+    },
+    {
+      "id": 6,
+      "nombre": "Batería Acústica Pearl Roadshow",
+      "categoria": "Percusión",
+      "precio": 750.00,
+      "stock": 4
+    },
+    {
+      "id": 7,
+      "nombre": "Teclado Sintetizador Roland XPS-30",
+      "categoria": "Teclados",
+      "precio": 950.00,
+      "stock": 6
+    },
+    {
+      "id": 8,
+      "nombre": "Cable XLR Pro Co 10ft",
+      "categoria": "Accesorios",
+      "precio": 25.00,
+      "stock": 50
+    }
+  ],
+  "empresa": {
+    "nombre": "Sound & Music Systems",
+    "ubicación": "Chiclayo, Perú"
+  }
+}
